@@ -8,13 +8,13 @@ Coming Soon is a landing page built using HTML, CSS, and JavaScript. It features
 
 ## 🌐Live Demo
 
-()
+(https://rahafjadallah.github.io/Coming-Soon-Countdown/)
 
 ---
 
 ## 📸 Preview
 
-
+https://rahafjadallah.github.io/Coming-Soon-Countdown/<img width="1365" height="650" alt="image" src="https://github.com/user-attachments/assets/14f2c9b0-ab27-4fe9-b5f7-c89d98243819" />
 
 ---
 
